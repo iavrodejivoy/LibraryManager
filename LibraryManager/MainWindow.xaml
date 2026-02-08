@@ -1,0 +1,25 @@
+﻿<Window x:Class="LibraryManager.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LibraryManager"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="20">
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+            <TextBox x:Name="TBsearch" Width="200" Height="20" VerticalAlignment="Top" TextChanged="TBsearch_TextChanged"/>
+            <Button x:Name="Badd" Width="100" Content="Добавить" Height="20" Margin="20,0" Click="Badd_Click" />
+        </StackPanel>
+
+        <DataGrid x:Name="DGBooks" AutoGenerateColumns="False" Margin="0,40,0,0" IsReadOnly="True" MouseDoubleClick="DGBooks_MouseDoubleClick">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Название" Binding="{Binding Name}"/>
+                <DataGridTextColumn Header="Автор" Binding="{Binding Author}"/>
+                <DataGridTextColumn Header="Год издания" Binding="{Binding Year}"/>
+                <DataGridTextColumn Header="Жанр" Binding="{Binding Genre}"/>
+                <DataGridTextColumn Header="Статус" Binding="{Binding Status}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

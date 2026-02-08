@@ -1,0 +1,34 @@
+﻿<Window x:Class="LibraryManager.PEdit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LibraryManager"
+        mc:Ignorable="d" MaxHeight="450" MaxWidth="500"
+        Title="PEdit" Height="450" Width="500">
+    <Grid>
+        <StackPanel Margin="100, 0" VerticalAlignment="Center">
+            <Label Content="Название"/>
+            <TextBox x:Name="TBname"/>
+
+            <Label Content="Автор"/>
+            <TextBox x:Name="TBauthor"/>
+
+            <Label Content="Год издания"/>
+            <TextBox x:Name="TByear"/>
+
+            <Label Content="Жанр"/>
+            <TextBox x:Name="TBgenre"/>
+
+            <Label Content="Статус"/>
+            <TextBox x:Name="TBstatus"/>
+
+            <StackPanel Orientation="Horizontal" Margin="0,15,0,15">
+                <Button Content="Сохранить" Width="140" Click="Sbutton_Click" Background="Lime"/>
+                <Button Content="Удалить" Width="140" Click="Dbutton_Click" Background="Red" Margin="15,0,0,0" x:Name="Dbutton"/>
+            </StackPanel>
+            
+            <Button Content="Отмена" Click="Cbutton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
